@@ -1,3 +1,9 @@
 {
-    "cSpell.enabled": false
+    "cSpell.enabled": false,
+    "chat.tools.terminal.autoApprove": {
+        "/^php -v$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
 }
