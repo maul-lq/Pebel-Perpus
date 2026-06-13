@@ -1,0 +1,5 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+LOGIN-01 - GET CAPTCHA,1,10,10,10,"0,00","0,000%","100,00000","495,51","23,83","5074,0"
+LOGIN-02 - POST Login Admin,1,81,81,81,"0,00","0,000%","12,34568","4,94","5,43","410,0"
+F-KR-01 - Open Kelola Ruangan,1,88,88,88,"0,00","0,000%",",35348","8569,17","1,03","24823983,0"
+TOTAL,3,59,10,88,"35,24","0,000%","1,02599","8292,59","1,22","8276489,0"

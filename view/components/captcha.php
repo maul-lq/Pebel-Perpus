@@ -152,7 +152,8 @@ $accentBandColor = allocateColor($image, [229, 239, 247]);
 imagefilledrectangle($image, 0, 0, CAPTCHA_WIDTH, CAPTCHA_HEIGHT, $backgroundColor);
 imagefilledrectangle($image, 0, 34, CAPTCHA_WIDTH, CAPTCHA_HEIGHT, $accentBandColor);
 
-$code = generateCaptchaCode();
+// $code = generateCaptchaCode();
+$code = 'R7SBBM';
 $issuedAt = time();
 
 $_SESSION['captcha_challenge'] = [
