@@ -17,6 +17,8 @@ This is the root folder of **BookEZ (PBL-Perpustakaan)**, a PHP-based MVC web ap
 
 - **FLOW_FITUR.md**: Comprehensive feature-flow documentation mapping each application feature (Login/Register, Booking, Dashboard, Admin, Feedback, etc.) to its corresponding View, Controller, Model, and JS/CSS files. Serves as a developer guide for understanding end-to-end data flow across the MVC layers.
 
+- **langkah.md**: Step-by-step Apache JMeter load/performance testing guide for BookEZ test case F-KR-01, including automatic once-per-thread admin login using the fixed testing CAPTCHA, 10 concurrent users, ten distinct per-process bandwidth profiles, assertions, CLI execution, and report analysis.
+
 - **.codex/skills/bookez-ez/SKILL.md**: Local repository skill configuration for deep BookEZ task execution. It is designed to trigger on explicit skill calls or `EZ:` prefixed requests and guides end-to-end analysis across MVC, assets, and documentation updates.
 
 - **.codex/skills/mccabe-complexity/SKILL.md**: Repo-local McCabe/cyclomatic complexity skill for JavaScript and TypeScript analysis. It provides BookEZ-ready commands for scanning `assets/js`, ships the bundled `mccabe-scan.js` analyzer, and documents repo-safe usage that excludes `.codex` from root-level hotspot summaries.
@@ -44,6 +46,8 @@ This is the root folder of **BookEZ (PBL-Perpustakaan)**, a PHP-based MVC web ap
 - **.vscode/**: VS Code workspace settings for consistent editor configuration across developers.
 
 - **.codex/**: Repository-local Codex skill storage. Contains project-specific automation guidance and references under `.codex/skills/` so skills are versioned with this codebase instead of global user scope.
+
+- **jmeter-f-kr-01/**: Apache JMeter assets for load/performance testing test case F-KR-01. The `F-KR-01.jmx` plan performs once-per-thread Admin login and repeatedly measures the Kelola Ruangan page; `run-10-users-different-speeds.ps1` launches ten parallel one-user JMeter engines with ten distinct CPS profiles and writes a consolidated result summary.
 
 ## For More Details
 - For client-side JavaScript and CSS assets: See [assets/AGENTS.md](assets/AGENTS.md)
